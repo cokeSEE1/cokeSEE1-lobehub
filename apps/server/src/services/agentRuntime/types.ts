@@ -8,9 +8,9 @@ import type {
 } from '@lobechat/context-engine';
 import type { ChatTopicBotContext, UserInterventionConfig } from '@lobechat/types';
 
-import { type ServerUserMemoryConfig } from '@/server/modules/Mecha/ContextEngineering/types';
-import type { AgentSignalOperationMarker } from '@/server/services/agentSignal/operationMarker';
-import type { DeviceAccessReason } from '@/server/services/aiAgent/deviceAccessPolicy';
+import { type ServerUserMemoryConfig } from '~server/modules/Mecha/ContextEngineering/types';
+import type { AgentSignalOperationMarker } from '~server/services/agentSignal/operationMarker';
+import type { DeviceAccessReason } from '~server/services/aiAgent/deviceAccessPolicy';
 
 import { type AgentHook } from './hooks/types';
 

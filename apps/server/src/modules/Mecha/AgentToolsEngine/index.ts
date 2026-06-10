@@ -32,7 +32,7 @@ import { resolveRuntimeMode } from '@/helpers/executionTarget';
 import {
   buildAllowedBuiltinTools,
   DEVICE_TOOL_IDENTIFIERS,
-} from '@/server/services/aiAgent/deviceToolRegistry';
+} from '~server/services/aiAgent/deviceToolRegistry';
 
 import {
   type ServerAgentToolsContext,
